@@ -1,2 +1,17 @@
-# cryptography-explorer
-暗号技術の仕組みと限界を図で学ぶ日本語教材。全40シナリオを収録。
+# Cryptography Explorer
+
+暗号が何を守り、どの条件でその保護が失われるかを図で学ぶ日本語教材。10のメインテーマと4つのサブテーマ、40シナリオを収録。
+
+index.html をPCの新しいブラウザーで開きます。共通鍵暗号の通常通信から「進む」で送信と復号を確認し、次に傍受の例で攻撃者が読める情報を比べてください。「戻る」「最初から」で再確認できます。処理図の下に情報の所在が続きます。狭い画面や拡大時は図の中もスクロールしてください。
+
+暗号演算や通信を実行しない概念モデルです。実装や安全性の判定には各規格を参照してください。
+
+v1.0.0 ｜ 正式版。MIT（LICENSE参照）。
+
+図が小さい場合は画面上部の「文字サイズ」を押してください。110%、120%では図の中を上下左右にスクロールできます。次の100%で全体表示に戻ります。小型画面では100%でもスクロールが必要です。
+
+## 公開ページ・リリース
+
+- [Cryptography Explorer v1.0.0（GitHub Pages）](https://peridotan.github.io/cryptography-explorer/)
+- [v1.0.0 Release](https://github.com/peridotan/cryptography-explorer/releases/tag/v1.0.0)
+- [Personal Portal](https://peridotan.github.io/)
