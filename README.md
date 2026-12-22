@@ -6,12 +6,12 @@ index.html をPCの新しいブラウザーで開きます。共通鍵暗号の�
 
 暗号演算や通信を実行しない概念モデルです。実装や安全性の判定には各規格を参照してください。
 
-v1.0.1 ｜ 正式版。MIT（LICENSE参照）。
+v1.0.2 ｜ 正式版。MIT（LICENSE参照）。1920×1080 CSS viewport・文字サイズ100%で学習領域を1画面に収容する設計。狭い画面、文字拡大・ズーム時にはスクロールを許容します。
 
 図が小さい場合は画面上部の「文字サイズ」を押してください。110%、120%では図の中を横スクロールできます。文字サイズは100%に戻せます。小型画面では100%でもスクロールが必要です。
 
 ## 公開ページ・リリース
 
-- [Cryptography Explorer v1.0.1（GitHub Pages）](https://peridotan.github.io/cryptography-explorer/)
-- [v1.0.1 Release](https://github.com/peridotan/cryptography-explorer/releases/tag/v1.0.1)
+- [Cryptography Explorer v1.0.2（GitHub Pages）](https://peridotan.github.io/cryptography-explorer/)
+- [GitHub Releases](https://github.com/peridotan/cryptography-explorer/releases)
 - [Personal Portal](https://peridotan.github.io/)
